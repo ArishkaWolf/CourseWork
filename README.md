@@ -48,10 +48,16 @@ Content/_Main/
 1. Установить Unreal Engine 5.5.
 2. Клонировать репозиторий.
 3. Убедиться, что установлен Git LFS:
-git lfs install
-git lfs pull
+  ```
+  git lfs install
+  git lfs pull
+  ```
 4. Открыть файл проекта:
-CourseWork.uproject
+  ```
+  CourseWork.uproject
+  ```
 5. Открыть карту:
-Content/_Main/Maps/AimLevel
+  ```
+  Content/_Main/Maps/AimLevel
+  ```
 6. Запустить проект через Play в Unreal Editor.
